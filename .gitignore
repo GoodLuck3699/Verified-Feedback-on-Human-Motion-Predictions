@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Raw per-episode results (regenerate with the scripts; ~100 MB)
+results/**/*.npz
+
+# PNG previews written next to the results
+results/**/*.png

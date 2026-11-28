@@ -1,0 +1,15 @@
+{
+  "alpha": 0.05,
+  "eta": 0.2,
+  "delay": 10,
+  "seeds": 30,
+  "n_train": 3000,
+  "n_sigma": 1000,
+  "n_cal": 500,
+  "n_test": 4000,
+  "eta_decay": {
+    "eta0": 1.0,
+    "c": 20
+  },
+  "shrink_n0": 50
+}
