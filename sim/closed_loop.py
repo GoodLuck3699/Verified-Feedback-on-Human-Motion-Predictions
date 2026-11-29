@@ -1,6 +1,6 @@
 """Closed-loop robot crossing the human flow, consuming the calibrated tubes.
 
-Setting (as in CDT / Dixit et al.): humans are NON-REACTIVE (they ignore the robot);
+Setting: humans are NON-REACTIVE (they ignore the robot);
 the robot plans in closed loop against one prediction + tube issued at t = T_OBS.
 
 Robot: single integrator, v_max = 1 m/s, dt = DT, radius 0.3 m (human radius 0.3 m).
